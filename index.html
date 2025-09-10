@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farhan - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- CSS-only mobile menu checkbox -->
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+    
+    <header>
+        <nav class="navbar">
+            <div class="navbar-container">
+                <a href="#" class="logo">Farhan</a>
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <label for="menu-toggle" class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="greetings">Hello, I'm Farhan <span class="wave">👋</span></h1>
+                <p class="nim">M0403241144</p>
+                <p class="description">I'm an undergraduate Computer Science Student at IPB University from Proxy Fisher with massive interest in Machine Learning and AI. I'm proficient in Python for data analysis and machine learning.</p>
+                <div class="cta-buttons">
+                    <a href="#skills" class="btn btn-primary">View My Skills</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="avatar">F</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-text">
+                <h2 class="about-title">About Me</h2>
+                <p class="description">My name is Muhammad Farhan Wahyu Kamil. You can call me Farhan or WK. I'm an undergraduate student at IPB University majoring in Computer Science. My proxy is Proxy Fisher.</p>
+                <p class="description">I'm a tech-enthusiast especially in AI and Machine Learning. My interest in this field stems from how data can be used in decision-making and creating intelligent solutions that can make a positive impact on society.</p>
+                <p class="description">Beyond academics, I enjoy exploring new technologies, working on coding projects, and staying updated with the latest developments in the AI field.</p>
+            </div>
+            <div class="about-illustration"></div>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <div class="skills-container">
+            <h2 class="skills-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">👨🏻‍💻</div>
+                    <h3 class="skill-name">Python</h3>
+                    <p class="skill-description">Data analysis, machine learning, web development, and automation scripts</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">{}</div>
+                    <h3 class="skill-name">Machine Learning</h3>
+                    <p class="skill-description">Supervised & unsupervised learning, neural networks, and model optimization</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">📊</div>
+                    <h3 class="skill-name">Data Analysis</h3>
+                    <p class="skill-description">Statistical analysis, data visualization, and insights generation</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🧠</div>
+                    <h3 class="skill-name">AI Development</h3>
+                    <p class="skill-description">Deep learning, computer vision, and intelligent system design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="contacts" id="contact">
+        <div class="footer-content">
+            <h2 class="footer-title">Let's Connect!</h2>
+            <p class="description">Interested in collaborating or have any questions? Feel free to reach out!</p>
+            
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" class="form-input" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-input" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-input form-textarea" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="form-submit">Send Message</button>
+            </form>
+            <p>&copy; 2024 Muhammad Farhan Wahyu Kamil. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
